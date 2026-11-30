@@ -1,4 +1,4 @@
-# morseTX for Cardputer
+# morseTX for Cardputer ADV
 Morse message sending for Cardputer / FW &amp; Javascript (Bruce)
 
 ## Arduino IDE
