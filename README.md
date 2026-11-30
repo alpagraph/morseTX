@@ -8,5 +8,5 @@ Open .ino file into Arduino IDE then compile for ESP32
 Copy file to SDcard and install/laucnh it with Launcher
 
 ## Javascript (for Bruce FW)
-[morseTX.js
-](morseTX.js)
+[MorseTX.js
+](MorseTX.js)
